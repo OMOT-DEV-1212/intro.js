@@ -1,4 +1,4 @@
-name = Omotayo Olomo;
+name = Omotayo;
 age = 25;
 fav_lan = "Python";
 
